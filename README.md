@@ -1,136 +1,82 @@
 <div align="center">
 
-<img src="./hero.svg" alt="Zaid Shareef profile header" width="100%">
+<img src="hero.svg" alt="Zaid Shareef - Junior Full-Stack Developer" width="100%"/>
+
+<br/>
+
+<a href="https://portfolio-zaid-chi.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=D4AF37&labelColor=0D1117&color=D4AF37" alt="Portfolio"/></a>
+<a href="https://linkedin.com/in/zaid-shareef-b5753b2a7"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=D4AF37&labelColor=0D1117&color=D4AF37" alt="LinkedIn"/></a>
+<a href="mailto:zaidshareef1852@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=D4AF37&labelColor=0D1117&color=D4AF37" alt="Email"/></a>
 
 </div>
 
-<div align="center">
+<img src="divider.svg" width="100%" alt=""/>
 
-<img src="./hero-stats.svg" alt="GitHub profile statistics" width="100%">
+## ▲ About
 
-</div>
+Junior Full-Stack Developer and Software Engineering graduate (Hashemite University) with hands-on experience building web and mobile applications with **React**, **Next.js**, and **Node.js**. I completed a frontend development internship and led a four-person team to deliver a multi-role graduation project from system design through deployment. I'm currently completing a 100-hour full-stack program focused on Node.js, Express.js, MongoDB, Next.js, and Docker.
 
-<div align="center">
+<img src="divider.svg" width="100%" alt=""/>
 
-<img src="./streak-stats.svg" alt="Contribution web swing" width="100%">
+## ▲ Tech Stack
 
-</div>
+**Languages**  
+![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&logo=javascript&logoColor=D4AF37) ![TypeScript](https://img.shields.io/badge/TypeScript-0D1117?style=flat-square&logo=typescript&logoColor=D4AF37) ![C#](https://img.shields.io/badge/C%23-0D1117?style=flat-square&logo=dotnet&logoColor=D4AF37) ![SQL](https://img.shields.io/badge/SQL-0D1117?style=flat-square&logo=postgresql&logoColor=D4AF37) ![HTML5](https://img.shields.io/badge/HTML5-0D1117?style=flat-square&logo=html5&logoColor=D4AF37) ![CSS3](https://img.shields.io/badge/CSS3-0D1117?style=flat-square&logo=css3&logoColor=D4AF37) ![Sass](https://img.shields.io/badge/SCSS-0D1117?style=flat-square&logo=sass&logoColor=D4AF37)
 
-<div align="center">
+**Frontend**  
+![React](https://img.shields.io/badge/React-0D1117?style=flat-square&logo=react&logoColor=D4AF37) ![Next.js](https://img.shields.io/badge/Next.js-0D1117?style=flat-square&logo=nextdotjs&logoColor=D4AF37) ![React Native](https://img.shields.io/badge/React_Native-0D1117?style=flat-square&logo=react&logoColor=D4AF37) ![Redux](https://img.shields.io/badge/Redux_Toolkit-0D1117?style=flat-square&logo=redux&logoColor=D4AF37) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0D1117?style=flat-square&logo=tailwindcss&logoColor=D4AF37) ![Figma](https://img.shields.io/badge/Figma-0D1117?style=flat-square&logo=figma&logoColor=D4AF37)
 
-<img src="./achievements.svg" alt="Developer achievements" width="100%">
+**Backend & APIs**  
+![Node.js](https://img.shields.io/badge/Node.js-0D1117?style=flat-square&logo=nodedotjs&logoColor=D4AF37) ![Express](https://img.shields.io/badge/Express.js-0D1117?style=flat-square&logo=express&logoColor=D4AF37) ![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-0D1117?style=flat-square&logo=dotnet&logoColor=D4AF37) ![REST](https://img.shields.io/badge/REST_APIs-0D1117?style=flat-square&logoColor=D4AF37) ![JWT](https://img.shields.io/badge/JWT_Auth-0D1117?style=flat-square&logo=jsonwebtokens&logoColor=D4AF37) ![Socket.IO](https://img.shields.io/badge/Socket.IO-0D1117?style=flat-square&logo=socketdotio&logoColor=D4AF37) ![SignalR](https://img.shields.io/badge/SignalR-0D1117?style=flat-square&logo=dotnet&logoColor=D4AF37)
 
-</div>
+**Databases**  
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0D1117?style=flat-square&logo=postgresql&logoColor=D4AF37) ![MongoDB](https://img.shields.io/badge/MongoDB-0D1117?style=flat-square&logo=mongodb&logoColor=D4AF37) ![Redis](https://img.shields.io/badge/Redis_(fundamentals)-0D1117?style=flat-square&logo=redis&logoColor=D4AF37)
 
-<div align="center">
+**Tools & DevOps**  
+![Git](https://img.shields.io/badge/Git-0D1117?style=flat-square&logo=git&logoColor=D4AF37) ![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=flat-square&logo=github&logoColor=D4AF37) ![Postman](https://img.shields.io/badge/Postman-0D1117?style=flat-square&logo=postman&logoColor=D4AF37) ![Docker](https://img.shields.io/badge/Docker_(fundamentals)-0D1117?style=flat-square&logo=docker&logoColor=D4AF37) ![Azure](https://img.shields.io/badge/Azure-0D1117?style=flat-square&logo=microsoftazure&logoColor=D4AF37) ![Vercel](https://img.shields.io/badge/Vercel-0D1117?style=flat-square&logo=vercel&logoColor=D4AF37)
 
-<img src="./web-arsenal.svg" alt="Zaid Shareef technology arsenal" width="100%">
+<img src="divider.svg" width="100%" alt=""/>
 
-</div>
+## ▲ Experience
 
-## Missions
+**Full-Stack Software Engineering Training** · PSUT Training Center · *Nov 2026 – Present*  
+100-hour program covering web fundamentals, HTML5/CSS3/SCSS, JavaScript and TypeScript, Node.js and Express.js REST APIs, MongoDB/Mongoose, JWT authentication and RBAC, Redis caching, Socket.IO, React, Next.js (App Router), testing with Supertest, Docker, CI/CD, and deployment.
 
-### SWAG — Smart Automotive Platform
+**Frontend Development Intern** · Petra Marketing Solutions, Amman · *Jul 2026 – Aug 2026*  
+Developed React and React Native interfaces, admin dashboards, and an e-commerce website, from UI/UX design and prototyping through deployment, and collaborated with the backend developer on REST API integration.
 
-A mobile platform connecting car owners with verified automotive vendors.
+<img src="divider.svg" width="100%" alt=""/>
 
-**React Native · ASP.NET Core · PostgreSQL · SignalR · JWT · Azure**
+## ▲ Projects
 
-* 90+ mobile screens
-* Customer, Vendor, and Admin roles
-* Real-time chat and notifications
-* OTP verification
-* AI-powered Car Assistant
-* 93 REST endpoints
-* 31 database tables
-* Azure deployment
-* 33-test xUnit suite
+### Full-Stack Training Practice Projects · *Nov 2026 – Present*
+Topic-based practice projects covering frontend, backend, database, API, authentication, and development-workflow concepts.  
+**[Track my practice projects on GitHub](https://github.com/PSUTcourse)**
 
-[View Project](https://github.com/Marah-Eid/SWAG-App)
+### GYMRAT · Gym Workout & Schedule Tracker · *Final project, in progress*
+A full-stack web app for gym members to organize schedules, log workouts, and track lifted weights. The backend structure is built; the remaining features are added as each course topic is taught.  
+`Node.js` `Express.js` `MongoDB` `Mongoose`
 
-### Waves E-Commerce
+### Waves E-Commerce · *Jul 2026 – Aug 2026*
+Bilingual Arabic/English RTL storefront with 23 pages and 19 reusable components, integrating product filtering, cart, and checkout flows with a REST API.  
+`React` `Vite` `Tailwind CSS` `Axios` `Figma` `Laravel REST API`  
+[Full project](https://github.com/rrehhamm/Waves-Final) · [Frontend](https://github.com/rrehhamm/Waves-Final/tree/main/wavesFrontend)
 
-A bilingual Arabic and English e-commerce frontend with full RTL support.
+### SWAG · Smart Automotive Services Platform · *Graduation project, Nov 2025 – Jun 2026*
+Led a four-person team to build a multi-role mobile app (Customer, Vendor, Admin) with 90+ screens, real-time chat, notifications, JWT authentication, OTP email verification, and an AI assistant.  
+`React Native (Expo)` `ASP.NET Core` `PostgreSQL` `SignalR` `Azure` `Redux Toolkit`  
+[Full project](https://github.com/Marah-Eid/SWAG-App)
 
-**React · Vite · Tailwind CSS · Axios · Laravel REST API**
+<img src="divider.svg" width="100%" alt=""/>
 
-* 23 pages
-* 19 reusable components
-* Product filtering
-* Cart and checkout flows
-* Admin dashboard
-* Arabic and English support
-* Full RTL interface
-* REST API integration
+## ▲ Education
 
-### SpinProduct
+**B.Sc. Software Engineering** · Hashemite University, Zarqa, Jordan · *2022 – 2026*
 
-A browser-based 360-degree product showcase tool for social-media product sellers.
-
-**React · Vite · Tailwind CSS · Canvas API · MediaRecorder API · Gemini Veo**
-
-* 60-frame product rotation
-* Lighting and shadow controls
-* Rotation speed and direction controls
-* WebM video export
-* Custom GIF generation
-* Instagram post, story, and square formats
-* AI-generated video integration
-
-### TaskPro
-
-A responsive task management dashboard with authentication, CRUD functionality, search, and filtering.
-
-**React · Vite · Tailwind CSS · Axios · Laravel REST API**
-
-* Protected admin routes
-* CRUD task management
-* Search and filtering
-* Bearer token authentication
-* Session timeout handling
-* Mock and live API modes
+<img src="divider.svg" width="100%" alt=""/>
 
 <div align="center">
 
-<img src="./web-swing.svg" alt="Contribution web" width="100%">
-
-</div>
-
-## About
-
-Software Engineering graduate and Full-Stack Developer focused on modern web and mobile applications.
-
-Primary development areas:
-
-* React and React Native
-* ASP.NET Core and REST APIs
-* PostgreSQL and Supabase
-* UI/UX and Figma
-* Git, GitHub, Azure, Vercel, and Postman
-* System analysis, UML, testing, and Agile development
-
-## Connect
-
-<div align="center">
-
-<a href="https://linkedin.com/in/zaid-shareef-b5753b2a7">
-<img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-</a>
-
-<a href="https://portfolio-zaid-chi.vercel.app">
-<img src="https://img.shields.io/badge/Portfolio-Website-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio">
-</a>
-
-<a href="mailto:zaidshareef1852@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-</a>
-
-</div>
-
-<br>
-
-<div align="center">
-
-<img src="./hero.svg" alt="" width="100%">
+**More of my creative and development work lives in my [portfolio](https://portfolio-zaid-chi.vercel.app).**
 
 </div>
